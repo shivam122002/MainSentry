@@ -19,7 +19,8 @@
     <Description>Modular .NET email syntax, DNS, MX, provider, SPF/DMARC and optional SMTP evidence validation. SMTP probing is disabled by default.</Description>
     <PackageTags>email;validation;dns;mx;spf;dmarc;smtp;deliverability</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryType></RepositoryType>
+    <RepositoryUrl>https://github.com/shivam122002/MainSentry</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageReleaseNotes>Initial alpha release. Mailbox checks are evidence only; SMTP probing is opt-in.</PackageReleaseNotes>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
