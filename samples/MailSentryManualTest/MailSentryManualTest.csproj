@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MailSentry.Core\MailSentry.Core.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.EmailValidator\MailSentry.EmailValidator.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.Dns\MailSentry.Dns.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.Smtp\MailSentry.Smtp.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.Disposable\MailSentry.Disposable.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

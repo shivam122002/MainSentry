@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\MailSentry.Core\MailSentry.Core.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.EmailValidator\MailSentry.EmailValidator.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.Disposable\MailSentry.Disposable.csproj" />
+    <ProjectReference Include="..\..\src\MailSentry.Risk\MailSentry.Risk.csproj" />
+  </ItemGroup>
+
+</Project>
